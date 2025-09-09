@@ -38,8 +38,8 @@
             understand how to navigate to a better place?</p>
             <br>
             <div class="btn-wrapper">
-                <button class="btn-2">Find out more</button>
-                <button class="btn-1">Reach Out</button>
+                <a href='#bio-block'class="btn-2">Find out more</a>
+                <a href='#form-wrapper' class="btn-1">Reach Out</a>
             </div>
         </div>
     </div>
@@ -55,7 +55,7 @@
         <h2 class="block-title name">Dr. Warren Hickson</h2>
     </div>
     <div class="bio-section">
-        <div class="bio-block">
+        <div id="bio-block">
             <h2 class="bio-title">About Me</h2>
             <div class="bio-container">
                 <div class="img-container"></div>
@@ -110,13 +110,14 @@
             I mainly work with individuals online via a secure video platform.</p>
             <h2 class="info-title">Couples Sessions</h2>
             <p class="info-desc">An opportunity to work together in a safe space to explore, realign
-            and work on tensions. I can help develop a greater understamdomg amd awareness of each other, and 
+            and work on tensions. I can help develop a greater understanding and awareness of each other, and 
             importantly, explore how your future hopes can be realised.</p>
             <h2 class="info-title">Coaching Sessions</h2>
             <p class="info-desc">Each session is for 1 hour. These can be 1-1 or with a team, exploring goals, 
             team building, innovation and belonging.</p>
         </div>
-        <div class="form-wrapper">
+        <div id="form-wrapper">
+            <h1 class="form-title">Get in touch </h1>
             <form class="form" action="https://formspree.io/f/xjvowzqk" method="POST">
                 <label for="first-name">First Name</label>
                 <input type="text" id="first-name" name="first-name" required>
@@ -126,11 +127,18 @@
                 <input type="email" id="email" name="email" required>
                 <label for="focus">Your focus- therapy- coaching- both</label>
                 <input type="text" id="focus" name="focus" required>
-                <label for="message">A brief summary of why you're reaching out</label>
+                <label for="message">Summary of why you're reaching out</label>
                 <textarea id="message" name="message" rows="4" required></textarea>
                 <button class="submit-btn" type="submit">Submit</button>
             </form>
         </div>
-    </div>  
+    </div> 
+    <footer class="site-footer">
+        <p>&copy; <span id="year">2025</span> Warren Hickson Psychotherapy and Coaching. All rights reserved.</p>
+    </footer>
+
+    <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    </script> 
 </body>
 </html>
