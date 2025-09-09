@@ -1,0 +1,520 @@
+:root{
+    --black: #242222;
+    --white: #F9F6F7;
+    --primary: #154e5f;
+    --secondary: #4D7F91;
+}
+html{
+    width: 100%;
+    scrollbar-width: none;
+    overflow-x: hidden;
+}
+
+body{
+    width: 100%;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+h1,h2,h3{
+    margin: 0;
+}
+
+p{
+    color: var(--white);
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    margin: 0;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background-color: var(--primary);
+}
+.nav-text{
+    color: var(--white);
+    margin-right: 3rem;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: end;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.nav-logo{
+    margin: none;
+}
+
+.header-name{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+#logo{
+    padding: 5px;
+    width: 8em;
+    height: 8em;
+}
+.title-strip{
+    width: 100%;
+    background-color: var(--primary);
+}
+.bio-section{
+    margin: 0 auto;
+}
+.bio{
+    text-align: center;
+    margin: auto;
+    width: 75vw;
+    letter-spacing: normal;
+    font-size: 1.2em;
+    color: var(--black);
+    text-align: center;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 300;
+}
+
+.bio-title{
+    margin: 0 0 16px;
+    font-family: "montserrat", sans-serif;
+    color: var(--white);
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.block-title{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--white);
+    font-size: 1.6em;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-align: center;
+    padding: 16px;
+}
+
+.name{
+    border-bottom: solid 2px rgba(255, 255, 255, 0.39);
+}
+
+.page-block{
+    background-color: var(--primary);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.form{
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#message{
+    grid-column-start: 2;
+}
+
+.nav-tag{
+    display: flex;
+    justify-content: end;
+    align-content: end;
+    margin: 0 0 0 0;
+    padding: 4px 16px 0px 0px;
+    width: clamp(200px,6vw,250px);
+    font-size: 1.5em;
+}
+
+.nav-name{
+    font-family: "montserrat", sans-serif;
+    font-size:1.3em;
+    border-left: 4px solid var(--white);
+    padding-left: 16px;
+}
+
+svg.line{
+    margin: 0 16px 0 0;
+    padding: 0;
+    text-align: center;
+}
+
+.therapy{
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.home-container{
+    margin: auto;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-image: url("sunset.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+    width: 100%;
+    min-height: 33vh;
+    padding: 12px;
+}
+@media screen and (max-width: 1080px) {
+    .home-container{
+        height: 30vh;
+    }
+    .sub-text{
+        font-size: clamp(1.3em, 2.5vw, 1.5em);
+        margin: 5px 20px;
+    }
+    
+}
+.home-text{
+    width: clamp(280px, 90%, 500px);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.desc-title{
+    font-size: clamp(1.6em, 6vw, 2.4em);
+    line-height: 1.3;
+    text-align: center;
+    color: var(--white);
+    font-family: "Montserrat", sans-serif;
+}
+
+.desc-text{
+    text-align: center;
+    margin: 10px 35px;
+    letter-spacing: normal;
+    font-size: clamp(1em, 4.5vw, 1.4em);
+    line-height: 1.5;
+    margin: 10px auto;
+    color: var(--white);
+    max-width: 90%;
+    text-align: center;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.sub-text{
+    text-align: center;
+    margin: 5px 50px;
+    letter-spacing: normal;
+    font-size: clamp(0.95em, 4vw, 1.2em);
+    line-height: 1.4;
+    max-width: 85%;
+    color: var(--white);
+    text-align: center;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 300;
+}
+
+@media screen and (min-width: 768px) {
+    .home-text {
+        width: clamp(400px, 45vw, 500px);
+        margin-right: 40px;
+        text-align: left;
+    }
+    .desc-text, .sub-text {
+        margin: 10px 30px;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 1500px) {
+    .home-text{
+        margin-right: 100px;}
+    .home-container{
+        background-size: 100%;}
+}
+
+.btn-1{
+    margin: 5px 5px;
+    padding: 12px;
+    border: navy;
+    border-radius: 5px;
+    background-color: var(--primary);
+    color: var(--white);
+}
+.btn-2{
+    margin: 5px 5px;
+    padding: 12px;
+    border: navy;
+    border-radius: 5px;
+    background-color: var(--primary);
+    color: var(--white);
+}
+ .btn-1:active, .btn-2:active{
+    background-color: var(--secondary);
+ }
+
+.btn-wrapper{
+    margin: 0 auto;
+    text-align: center;
+}
+
+.quote-title{
+    font-family: "montserrat", sans-serif;
+    color: var(--white);
+    font-size: 1.5em;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-align: center;
+    max-width: 50vw;
+    margin: 0 auto;
+    text-shadow: 6px 2px 4px rgba(114, 114, 114, 0.5);
+}
+
+.quote-text{
+    padding: 125px;
+    width: 70%;
+    margin: 0 auto;
+    line-height: 2.2em;
+}
+.video-block{
+    display: flex;
+    height: 30vh;
+    background-color: var(--secondary);
+}
+.video-wrapper{
+    background-color: var(--black);
+    width: 35vw;
+    margin: auto;
+}
+.video-text{
+    color: var(--white);
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+    text-align: center;
+    padding: 100px 0;
+    margin: auto auto;
+    text-align: center;
+}
+.quote-block{
+    width: 100%;
+    background: var(--secondary);
+}
+
+.bio-desc-text{
+    margin: 10px 0;
+    color: var(--white);
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.2em;
+    width: 70%;
+}
+
+.bio-block{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--secondary);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bio-text-container{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1100px;
+    margin: 2rem 4rem;
+    padding: 0 2rem;
+}
+.bio-container{
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    justify-content: center;
+    max-width: 1200px;
+}
+
+.img-container{
+    flex: 1 1 300px;
+    min-height: 250px;
+    max-width: 400px;
+    background-image: url("Wh.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bio-img-text{
+    margin: 2rem 4rem 2rem 0rem;
+    flex: 1 1 400px;
+    text-align: left;
+    font-size: 1.2em;
+    color: var(--white);
+    text-align: center;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+    background: rgba(21, 78, 95, 0.5);
+    padding: 1rem;
+    border-radius: 5px;
+}
+.bio-desc-text-1,
+.bio-desc-text-2{
+    font-size: 1.3rem;
+    line-height: 1,7;
+    color: var(--white);
+    font-family: "montserrat", sans-serif;
+}
+.bio-desc-text-1{
+    grid-column: 1 / 2;
+    grid-row-start: 1;
+}
+.bio-desc-text-2{
+    grid-column-start: 2 / 3;
+    grid-row-start: 1;
+    margin-right: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+    .bio-text-container {
+        grid-template-columns: 1fr; 
+        gap: 1.5rem;
+    }
+}
+.info-title{
+    margin: 0 0 16px;
+    font-family: "montserrat", sans-serif;
+    color: var(--white);
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-align: left;
+}
+
+.info-section{
+    width: 100%;
+    background: var(--secondary);
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.info-text{
+    width: 50vw;
+    margin: 0 0;
+    text-align: right;
+}
+
+.info-desc{
+    margin: 10px 0;
+    color: var(--white);
+    text-align: right;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.2em;
+    width: 70%;
+    text-align: left;
+}
+
+.form label{
+
+    text-align: right;
+    letter-spacing: normal;
+    font-size: 1.2em;
+    color: var(--white);
+    text-align: center;
+    font-family: "montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.form{
+    margin: auto 0;
+    width: 50vw;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+input{
+    display: block;
+    width: 40vw;
+    margin: 30px none;
+}
+#message{
+    width: 30vw;
+    resize: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+input[type=text]{
+    border: 1px solid #ccc;
+    border-radius: 4px;;
+    width: 30vw;
+}
+input[type=email]{
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 30vw;
+}
+input[tpye=text], select{
+    padding: 16px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=submit]{
+    background-color: var(--primary);
+    display: inline-block;
+}
+
+input[type=submit]:hover{
+    background-color: var(--secondary);
+}
+
+.submit-btn{
+    margin: 20px 0 0 0;
+    padding: 12px 24px;
+    border: navy;
+    border-radius: 5px;
+    background-color: var(--primary);
+    color: var(--white);
+    font-size: 1.2em;
+}
+
+.submit-btn:active{
+    background-color: var(--white);
+}
