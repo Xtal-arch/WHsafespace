@@ -37,7 +37,7 @@ p{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 30px;
+    padding: 16px 30px;
     background-color: var(--primary);
 }
 .nav-text{
@@ -120,10 +120,6 @@ p{
     justify-content: center;
 }
 
-#message{
-    grid-column-start: 2;
-}
-
 .nav-tag{
     display: flex;
     justify-content: end;
@@ -198,7 +194,7 @@ svg.line{
     margin: 10px 35px;
     letter-spacing: normal;
     font-size: clamp(1em, 4.5vw, 1.4em);
-    line-height: 1.5;
+    line-height: 1.2;
     margin: 10px auto;
     color: var(--white);
     max-width: 90%;
@@ -222,6 +218,9 @@ svg.line{
     font-optical-sizing: auto;
     font-style: normal;
     font-weight: 300;
+    background: rgba(21, 78, 95, 0.5);
+    padding: 0.5rem;
+    border-radius: 2%;
 }
 
 @media screen and (min-width: 768px) {
@@ -238,7 +237,7 @@ svg.line{
 
 @media (min-width: 1500px) {
     .home-text{
-        margin-right: 100px;}
+        margin-right: 80px;}
     .home-container{
         background-size: 100%;}
 }
@@ -339,14 +338,15 @@ svg.line{
 }
 .bio-text-container{
     display: grid;
-    gap: 2rem;
+    text-align: left;
+    gap: 8rem;
     grid-template-columns: 1fr 1fr;
     max-width: 1100px;
-    margin: 2rem 4rem;
+    margin: 0;
     padding: 0 2rem;
 }
 .bio-container{
-    margin: 2rem auto;
+    margin: 2rem 0 2rem 80px;
     display: flex;
     flex-wrap: wrap;
     gap: 2em;
@@ -356,18 +356,19 @@ svg.line{
 }
 
 .img-container{
-    margin: 2rem 0 0 4rem;
+    margin-right: 10px;
     flex: 1 1 300px;
-    min-height: 300px;
+    min-height: 320px;
     max-width: 500px;
     background-image: url("WH.jpeg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    border-radius: 0.25rem;
 }
 
 .bio-img-text{
-    margin: 2rem 4rem 0 2rem;
+    margin-left: 16px;
     flex: 1 1 400px;
     text-align: center;
     font-size: 1.2em;
@@ -384,7 +385,7 @@ svg.line{
 .bio-desc-text-1,
 .bio-desc-text-2{
     font-size: 1.3rem;
-    line-height: 1,7;
+    line-height: 1.2;
     color: var(--white);
     font-family: "montserrat", sans-serif;
 }
@@ -405,10 +406,20 @@ svg.line{
     }
 }
 .info-title{
-    margin: 0 0 16px;
+    margin: 0.5rem 0 0 0;
     font-family: "montserrat", sans-serif;
     color: var(--white);
     font-size: 1.8em;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-align: left;
+}
+
+.info-sub-title {
+    margin: 0.5rem 0 0 0;
+    font-family: "montserrat", sans-serif;
+    color: var(--white);
+    font-size: 1.2em;
     font-weight: 700;
     letter-spacing: 0.2em;
     text-align: left;
@@ -445,7 +456,7 @@ svg.line{
     input[type="text"],
     input[type="email"],
     textarea {
-        width: 90vw;
+        width: 100%;
         max-width: 90vw;
         box-sizing: border-box;
     }
@@ -455,13 +466,13 @@ svg.line{
 }
 
 .info-text{
-    padding: 2vw;
-    margin: 0 0;
+    padding: 0 4rem 0 0;
+    margin: 4rem 0 0 4rem;
     text-align: right;
 }
 
 .info-desc{
-    margin: 10px 0;
+    margin-bottom: 1rem;
     color: var(--white);
     text-align: right;
     font-family: "montserrat", sans-serif;
@@ -504,22 +515,25 @@ svg.line{
 input{
     display: block;
     margin: 30px none;
+    padding: 12px;
 }
 #message{
     width: 30vw;
     resize: none;
     border: 1px solid #ccc;
     border-radius: 4px;
+    padding: 16px 20px;
+    grid-column-start: 2;
 }
 input[type=text]{
     border: 1px solid #ccc;
     border-radius: 4px;;
-    max-width: 60vw;
+    max-width: 80vw;
 }
 input[type=email]{
     border: 1px solid #ccc;
     border-radius: 4px;
-    max-width: 60vw;
+    max-width: 80vw;
 }
 input[tpye=text], select{
     padding: 16px 20px;
@@ -561,14 +575,15 @@ input[type=submit]:hover{
     letter-spacing: 0.1em;
     text-align: center;
     padding: 2vh;
+    border-radius: 2rem 2rem 0 0;
+    background: var(--primary);
 }
 #form-wrapper{
     width: 90%;
     display: flex;
     text-align: center;
     background: rgba(21, 78, 95, 0.5);
-    border-radius: 3rem;
-    border: 2px solid var(--white);
+    border-radius: 2rem;
     margin: 4rem 4rem;
 }
 
@@ -585,4 +600,8 @@ input[type=submit]:hover{
     font-optical-sizing: auto;
     font-style: normal;
     font-weight: 300;
+}
+
+textarea{
+    font-family: "montserrat", sans-serif;
 }
